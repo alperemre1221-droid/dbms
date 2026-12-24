@@ -31,7 +31,13 @@ erDiagram
 ```
 
 ## Çalıştırma
-`cat 0*.sql | sqlite3 -header -column kutuphane.db` (tekrar çalıştırmadan önce kutuphane.db dosyasını silin)
+`sqlite3.exe` dosyasını bu klasöre koyup şunu çalıştırın:
+
+```
+.\sqlite3.exe -header -column kutuphane.db ".read 01_tablolar.sql" ".read 02_insert.sql" ".read 03_kumeleme.sql" ".read 04_join.sql"
+```
+
+Tekrar çalıştırmadan önce `kutuphane.db` dosyasını silin.
 
 ## Ekip üyeleri
 - Alper Emre Cesur
